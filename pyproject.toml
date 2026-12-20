@@ -14,7 +14,7 @@ dependencies = [
     "uvicorn[standard]>=0.30",
     "yt-dlp>=2026.7.4",
     # Security floors for the HTTP/multipart and transitive media libraries.
-    "starlette>=1.7.0",
+    "starlette>=1.11.0",
     "anyio>=4.14.2",
     "idna>=3.15",
     "msgpack>=1.2.1",
